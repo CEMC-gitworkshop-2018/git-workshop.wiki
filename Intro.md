@@ -1,0 +1,89 @@
+
+# Introduction
+
+* Christina Kemp
+* Catherine Leung
+
+# Github
+
+* A company that provides an online repository tool (github.com)
+* Free (as in beer) for open source projects
+	* If you want your work to be open to the world, it is completely free without any application process
+	* Pay for privacy (or apply for free private repos for education purposes)
+
+## Repository
+
+* A collection of files and tools for a project.
+	* Access control is handled at the repository level (who can read/write/admin it)
+	* How to organize what goes into each repo is up to you
+		* One repo per student per assignment
+		* One repo per student per course
+		* your choice
+
+* Each repository belongs to an individual or organization.
+	* the owner has admin rights to the repository
+		* for organizations, the owner of the org can dictate who has admin rights to a repo
+	* admin can dictate who has what type of access
+	* be careful about granting admin rights to your students.  it means they can delete the entire repo if they wanted to or grant access to whoever they want.
+
+* Other than the owner, other individuals can be granted various types of access:
+	* read - can see but not alter the content of the repo
+	* write - can alter content of the repo
+	* admin - can alter access permissions to the repo as well as delete it, transfer ownership etc. 
+
+* Each repository has:
+	* place to store source files (code) 
+	* a wiki 
+	* an issue tracker 
+	* graphs (visual representation of what was committed and when, who did the committing etc)
+	* other project management tools
+
+* Access generally matches the access level granted to each individual with the exception of the issue tracker
+	* Anyone with read access can create issues
+
+## Account types
+
+* Individual
+	* EVERYONE (you, your students... everyone) who uses github to store their work needs an individual account.
+	* Use your work related email to do this.  The education program has gotten more exacting about checking this in recent years
+
+* Organization
+	* Each Individual account can belong to 0 or more organizations
+	* Organizations provides tools for mass management of accounts hosted under the organization
+	* Organizations is an idea, not an actual organization.
+		* you can create a different organization for each course you teach
+	* You need this for use with github classroom
+
+## Github Education
+
+* Use education.github.com To get a free private repositories
+	* Create an organization
+	* Ask for free repositories for that organization
+	* Ask for more repos than you think you will need.  For example, suppose you teach 2 classes a year, 25 students per class.  You could ask for 50 free repos (covers one repo for all students for one year).  But... if you need to keep the work around for one year, then you need another 50 for the next year.
+	* NOTE: You can have an unlimited number of free public repositories without asking for a discount
+
+## Github Classroom
+
+* Use classroom.github.com for mass repository creation
+	* Create an assignment using github classroom will create a link.  
+	* student clicks on link to create a repository under your organization
+	* You can upload a roster, when students click link they choose who they are from roster list
+	* their userid (bearbear32) gets associated with name
+	* Can look up in classroom roster management to see who is who
+	* But...there is an easier way
+
+* Best Practice:
+	* For indivdual assignments, create a group assignment(not typo) with a maximum of 1 team member
+	* ask user to enter their real name for the team
+	* When repo is created, their real name will be part of repo name
+	* Easy for you to find within your organization with repository filter
+
+
+
+
+
+
+
+ 
+
+
