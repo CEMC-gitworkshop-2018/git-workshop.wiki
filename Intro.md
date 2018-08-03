@@ -80,6 +80,16 @@
 
 ## Organization Settings
 
+* Your organization has a few settings that you should alter for use with your school work:
+  * In **Member Privileges** Change the following:
+    * uncheck Repository Creation
+    * change **Repository permissions** to "None" for your organization members.  Your students will become members of your organization when they create repositories, if you don't change this, they will be able to see into each other's repositories
+
+
+     
+
+
+
 
 
 
