@@ -54,7 +54,7 @@ Decide who will do what and assign each issue to each member of the team
 ### Work on your own issue (github interface only)
 
 * Create a branch named after your issue.  For example, suppose you were given issue # 1 - make a title.  You can create a branch called "issue1-addtitle".
-* In that branch, add the one thing into the song.md file you were suppose to do.  NOTE: feel free to put in an error... write the wrong line of the song, misspell a word or two.  When you write code, not everything will be perfect.  Knowing how to deal with something wrong is part of the learning to use git/github.
+* In that branch, add the one thing into the song.md file you were suppose to do.  **NOTE: feel free to put in an error... write the wrong line of the song, misspell a word or two.  When you write code, not everything will be perfect.  Knowing how to deal with something wrong is part of the learning to use git/github.**
 * Issue a pull request(PR) for your issue into the master branch BUT DO NOT MERGE
 * Assign another member of your team as the reviewer (try to make it so everyone gets to be reviewer for at least one issue
 
