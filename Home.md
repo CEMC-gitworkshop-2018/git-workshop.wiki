@@ -1,3 +1,7 @@
+## Session 1
 * [Introduction](Intro)
-* [How to work in a Group](group work)
+
+## Session 2
+* [Understanding Git using Github](git-basics)
+* [Group Work In Github](group-work)
 
