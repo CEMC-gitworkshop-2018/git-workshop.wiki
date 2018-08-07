@@ -11,6 +11,23 @@
 	* If you want your work to be open to the world, it is completely free without any application process
 	* Pay for privacy (or apply for free private repos for education purposes)
 
+## Account types
+
+* Individual
+	* EVERYONE (you, your students) who uses github to store their work needs an individual account.
+	* Use your work related email to do this.  The education program has gotten more exacting about checking this in recent years
+
+* Organization
+	* Each Individual account can own or belong to 0 or more organizations
+	* Organizations provides tools for mass management of repositories hosted under the organization
+	* Organizations is an idea, not an actual organization.
+		* you can create a different organization for each course you teach
+        * Free to create an organization
+        * Free to host projects within organization publically
+	* You need an organization for use with github classroom
+        * You need an organization for github education
+
+
 ## Repository
 
 * A collection of files and tools for a project.
@@ -41,18 +58,7 @@
 * Access generally matches the access level granted to each individual with the exception of the issue tracker
 	* Anyone with read access can create issues
 
-## Account types
 
-* Individual
-	* EVERYONE (you, your students... everyone) who uses github to store their work needs an individual account.
-	* Use your work related email to do this.  The education program has gotten more exacting about checking this in recent years
-
-* Organization
-	* Each Individual account can belong to 0 or more organizations
-	* Organizations provides tools for mass management of accounts hosted under the organization
-	* Organizations is an idea, not an actual organization.
-		* you can create a different organization for each course you teach
-	* You need this for use with github classroom
 
 ## Github Education
 
