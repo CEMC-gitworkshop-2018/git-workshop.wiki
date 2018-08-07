@@ -23,9 +23,9 @@
 	* Organizations is an idea, not an actual organization.
 		* you can create a different organization for each course you teach
         * Free to create an organization
-        * Free to host projects within organization publically
-	* You need an organization for use with github classroom
-        * You need an organization for github education
+        * Free to host projects within organization publically (ask github education for free private repos under your organization)
+	* You need an organization if you want to use github classroom
+
 
 
 ## Repository
