@@ -13,7 +13,7 @@ Please start by creating a repo for your team.  Do the following:
 * You will all now have access to a repo.  In this repo there is a readme.md file and a song.md file.
   * You will eventually write a song to your song.md file
 
-(NOTE: These links to form repos with appropriate group access was created using [github classroom] (https://classroom.github.com) )
+NOTE: These links to form repos with appropriate group access was done by creating a group assignment using [github classroom](https://classroom.github.com)
 
 ### Issues:
 
