@@ -14,7 +14,7 @@
 ## Account types
 
 * Individual
-	* EVERYONE (you, your students) who uses github to store their work needs an individual account.
+	* Everyone (you, your students) who uses github to store their work needs an individual account.
 	* Use your work related email to do this.  The education program has gotten more exacting about checking this in recent years
 
 * Organization
