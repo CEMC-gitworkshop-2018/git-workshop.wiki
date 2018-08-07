@@ -1,6 +1,6 @@
 ## Working As a Group
 
-In this activity, we will explore how to work in a group using github. To do this, you will choose a few people and work together to write the out the lyrics to the song "The Itsy Bitsy Spider" - lyrics are in the reference section of this workshop (no more than 3 per team, please have at least 2 members).
+In this activity, we will explore how to work in a group using github. To do this, you will choose a few people and work together to write the out the lyrics to the song "The Itsy Bitsy Spider" - lyrics are in the reference section of this workshop.  Please create teams with 2 to 3 people in it.
 
 ### To start:
 
