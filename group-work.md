@@ -50,7 +50,7 @@ Put line 4 of the song into the song.md file
 
 ### Assign the issues:
 
-Decide who will do what and assign each issue to each member of the team
+Decide who will do what and assign each issue to various member of the team
 
 
 ### Work on your own issue (github interface only)
