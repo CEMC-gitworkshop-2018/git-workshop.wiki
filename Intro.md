@@ -4,10 +4,10 @@
 * Christina Kemp
 * Catherine Leung
 
-## Git Vs. Github
+# Git Vs. Github
 
-git is a revision distributed revision control system.
-github provides a web interface that makes working together using git easier to do.
+* git is a revision distributed revision control system.
+* github provides a web interface that makes working together using git easier to do.
 
 ## Revision Control systems
 
@@ -25,15 +25,6 @@ There are many out there.  recently git has become very popular
 * distributed (no central server)
 * fast
 * think of it as version file system
-
-
-## Github
-
-* provides infrastructure for sharing repositories user management
-* public vs private repos
-* free for open source **(don't open source your homework...it is against academic policy - ie considered to be cheating)**
-* will provide free micro plan (private repos) for students (get it at education.github.com)
-
 
 
 # Github
