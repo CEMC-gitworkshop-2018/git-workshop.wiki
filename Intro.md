@@ -114,11 +114,12 @@ There are many out there.  recently git has become very popular
 
 ## Organization Settings
 
-* Your organization has a few settings that you should alter for use with your school work:
-  * In **Member Privileges** Change the following:
-    * uncheck Repository Creation
-    * change **Repository permissions** to "None" for your organization members.  Your students will become members of your organization when they create repositories, if you don't change this, they will be able to see into each other's repositories.  
-       * Note that there are articles that say if you use github classroom, it will actually change this setting to none for you. Unfortunately this wasn't something I could test as all my organizations were set up long ago.  It is a good idea to just check to make sure that it is properly set.
+Your organization has a few default settings that you should alter for use with your students
+
+* In **Member Privileges** Change the following:
+  * uncheck Repository Creation
+  * change **Repository permissions** to "None" for your organization members.  Your students will become members of your organization when they create repositories, if you don't change this, they will be able to see into each other's repositories.  
+     * Note that there are articles that say if you use github classroom, it will actually change this setting to none for you. Unfortunately this wasn't something I could test as all my organizations were set up long ago.  It is a good idea to just check to make sure that it is properly set.
 
 
      
