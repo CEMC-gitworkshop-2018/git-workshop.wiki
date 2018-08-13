@@ -27,12 +27,17 @@ There are many out there.  recently git has become very popular
 * think of it as version file system
 
 
-# Github
+## Github
 
 * A company that provides an online repository tool (github.com)
 * Free (as in beer) for open source projects
 	* If you want your work to be open to the world, it is completely free without any application process
 	* Pay for privacy (or apply for free private repos for education purposes)
+
+
+**Session 1 is almost entirely about using Github and very little if anything about git.  Session 2 will be a more advance talk about git itself**
+
+# Github
 
 ## Account types
 
@@ -48,8 +53,7 @@ There are many out there.  recently git has become very popular
 		* you can create a different organization for each course you teach
         * Free to create an organization
         * Free to host projects within organization publically (ask github education for free private repos under your organization)
-	* You need an organization if you want to use github classroom
-
+	* **You need an organization if you want to use github classroom**
 
 
 ## Repository
@@ -76,7 +80,7 @@ There are many out there.  recently git has become very popular
 	* place to store source files (code) 
 	* a wiki 
 	* an issue tracker 
-	* graphs (visual representation of what was committed and when, who did the committing etc)
+	* insights (visual representation of what was committed and when, who did the committing, branches within repo, etc)
 	* other project management tools
 
 * Access generally matches the access level granted to each individual with the exception of the issue tracker
@@ -86,15 +90,15 @@ There are many out there.  recently git has become very popular
 
 ## Github Education
 
-* Use education.github.com To get a free private repositories
+* Use [education.github.com](https://education.github.com) To get a free private repositories
 	* Create an organization
 	* Ask for free repositories for that organization
-	* Ask for more repos than you think you will need.  For example, suppose you teach 2 classes a year, 25 students per class.  You could ask for 50 free repos (covers one repo for all students for one year).  But... if you need to keep the work around for one year, then you need another 50 for the next year.
+	* Ask for more repos than you think you will need.  For example, suppose you teach 2 classes a year, 25 students per class.  You could ask for 50 free repos (covers one repo for all students for one year).  But... if you need to keep the work around for one year, then you need another 50 for the next year.  If you plan to have invididual and group projects then you need to count those too... better to get more and not use than to get too few
 	* NOTE: You can have an unlimited number of free public repositories without asking for a discount
 
 ## Github Classroom
 
-* Use classroom.github.com for mass repository creation
+* Use [classroom.github.com](https://classroom.github.com) for mass repository creation
 	* Create an assignment using github classroom will create a link.  
 	* student clicks on link to create a repository under your organization
 	* You can upload a roster, when students click link they choose who they are from roster list
@@ -113,7 +117,8 @@ There are many out there.  recently git has become very popular
 * Your organization has a few settings that you should alter for use with your school work:
   * In **Member Privileges** Change the following:
     * uncheck Repository Creation
-    * change **Repository permissions** to "None" for your organization members.  Your students will become members of your organization when they create repositories, if you don't change this, they will be able to see into each other's repositories.  Note that if you use github classroom, it will actually change this setting to none for you. (My organizations are old so I don't know if this is true or not, but something to check)
+    * change **Repository permissions** to "None" for your organization members.  Your students will become members of your organization when they create repositories, if you don't change this, they will be able to see into each other's repositories.  
+       * Note that there are articles that say if you use github classroom, it will actually change this setting to none for you. Unfortunately this wasn't something I could test as all my organizations were set up long ago.  It is a good idea to just check to make sure that it is properly set.
 
 
      
