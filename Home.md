@@ -1,7 +1,7 @@
 ## Session 1
 * [Introduction](Intro)
 * [Setting Up An Assignment with Github Classroom](https://github.com/CEMC-gitworkshop-2018/git-workshop/blob/master/Creating%20class%20Repos%20using%20GitHub%20Classroom.pdf)
-* [Settint Up Eclipse for use with Github](https://github.com/CEMC-gitworkshop-2018/git-workshop/blob/master/Installation%20and%20Setup%20for%20Eclipse%20and%20GitHub.pdf)
+* [Setting Up Eclipse for use with Github](https://github.com/CEMC-gitworkshop-2018/git-workshop/blob/master/Installation%20and%20Setup%20for%20Eclipse%20and%20GitHub.pdf)
 * [Using github to host your course content](host-course-material)
 
 ## Session 2
