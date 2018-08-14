@@ -72,6 +72,11 @@ You can host a client side only website through github (ie if you are just doing
     * just use your master branch 
 * Go to your repo settings
    * scroll down to specify where your web content is.
+* your website is at 
+    * ```userid.github.io/reponame``` if your repo is in your individual account  
+    * ```organizationName.github.io/reponame``` if your repo is in your organization account
+
+
 
 
 
