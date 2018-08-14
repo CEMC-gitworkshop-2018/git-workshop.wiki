@@ -1,4 +1,10 @@
-Copy the text below to a wiki page for your students... feel free to edit it to suit your needs
+Copy the text below to a wiki page for your students... feel free to edit it to suit your needs.  Note that 
+```markdown
+![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
+```
+is an image link, so you might not want to alter that part of it
+
+
 
 ```markdown
 
