@@ -4,7 +4,7 @@
 * [Setting Up Eclipse for use with Github](https://github.com/CEMC-gitworkshop-2018/git-workshop/blob/master/Installation%20and%20Setup%20for%20Eclipse%20and%20GitHub.pdf)
 * [Providing Feedback through github](student-feedback)
 * [Using github to host your course content](host-course-material)
-* [Instructions writeup for students]
+* [Instructions writeup for students](Instructions-for-Students)
 
 ## Session 2
 * [Understanding Git using Github](git-basics)
