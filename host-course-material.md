@@ -9,19 +9,69 @@ Not only can github be used to provide a place for your students to submit assig
 * Use your issue tracker for discussion...Since all your students can create issues, you can actually use it like a discussion board.
 * You can host a website through your repository (client side code only).  This is done using github pages (more below)
 
+## Code tab
+
+* Create a repository on github (intialized with a readme and .gitignore)
+* Clone the repository (can be done via an ide or github desktop or command line)
+* This will create a folder on your local machine
+* Place your source files into this folder (you can also have subfolders)
+* To publish to github simply add, commit and push to your github remote.
+
+## Wiki
+
+* Here is a template for creating a basic home page.  This page is mostly links out.  
+* If the link (contained between the round brackets) begins with http or https, then it is external.  If it does not, then it is internal to the repo's wiki.  
+* When you are ready to write an assignment or addenda or whatever, simply login to github and click on the link.  It will bring up an editor for you.
+
+```markdown
 
 
-# Github pages
+* [Course Addenda](Course-Addenda)
+* [Course Notes](https://example.com)
 
-You can host a client side only website through github.  It is one of the easiest ways to find a place to host your website
-This is done by specifying a branch within your repository for this purpose.Simply put the files you want within this branch and you get a website.  
-If you are doing a web unit, this is one of the simplest ways for you to host your student's work... they simply have to setup the branch and push their web page files into that branch.
 
-# Some organizational tips:
+## Labs
+
+* [Lab 0](Lab-0)
+* [Lab 1](Lab-1)
+* [Lab 2](Lab-2)
+
+## assignments
+
+* [assignment 1](assignment-1)
+* [assignment 2](assignment-2)
+* [assignment 3](assignment-3)
+
+### Some wiki organizational tips:
 
 * Create a private repository and write up things you may wish to keep around (possibly alter) from semester to semester... this could include things like assignment writeups, testers, lab write ups.  When you need it, simply pull up the appropriate file/wiki page from private repo and copy into the one for your current course repo
 * For your course wiki home page, create a set of links to all your docs for term (you can always adjust).  Some documents will have a single semester life, while others may be around for years.
   * for multi-semester documents that you don't plan to change from term to term (for example, maybe you have a guide for documentation), create a separate repository either under your individual account or organization which can be read by anyone with the appropriate access.
   * provide a link to that instead of to a local page
 * When a new term occurs, simply copy and paste your home page, any multi-semester docs will still be there, new docs can be created by simply clicking on link and filling in the page.
+
+
+## resources
+
+* [debugging guide](debugging)
+* [animation](https://example.com)
+
+```
+
+
+## Issue
+
+Use it like a forum... everyone who can read can discuss.  
+
+## Github pages
+
+You can host a client side only website through github (ie if you are just doing plain html/css/js, then you can host it on github).  It is one of the easiest ways to find a place to host your website
+* To do this: 
+    * create a gh-pages branch or
+    * create a Doc folder in your master branch or 
+    * just use your master branch 
+* Go to your repo settings
+   * scroll down to specify where your web content is.
+
+
 
