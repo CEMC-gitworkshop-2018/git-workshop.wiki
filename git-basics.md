@@ -61,15 +61,15 @@ This file is now known to git.  git is storing a version of this file
 
 
 * hit the pencil icon in top right to edit the file
+![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
 
-![](https://scs.senecac.on.ca/~catherine.leung/img/reopen.png)
 
 * insert the following line after "HIJK"
 
 ```
 LMNOP
 ```
-![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
+![](https://scs.senecac.on.ca/~catherine.leung/img/reopen.png)
 
 
 
