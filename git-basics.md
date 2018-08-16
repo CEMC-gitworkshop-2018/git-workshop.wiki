@@ -45,6 +45,10 @@ QRS
 ```
 * hit the commit new file button (keep the default Commit directly to the master branch setting in the radio buttons)
 
+![](https://scs.senecac.on.ca/~catherine.leung/img/commitnew.png)
+
+
+
 This file is now known to git.  git is storing a version of this file
 
 ## Modify the file
@@ -55,6 +59,8 @@ This file is now known to git.  git is storing a version of this file
 LMNOP
 ```
 * then click commit changes button
+
+![](https://scs.senecac.on.ca/~catherine.leung/img/editfile1.png)
 
 ## Lets look at the history
 * click on the file in code tab
