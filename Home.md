@@ -12,3 +12,4 @@
 
 ### Optional Session 2 
 * [Understanding Git on the command line](git-cmd)
+* [Group Work with Local and Github Repositories](group-work-2)
