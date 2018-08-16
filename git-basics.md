@@ -15,7 +15,7 @@ In this first activity we will learn some basic git terminology by creating repo
   * check the the "Initialize with a README" checkbox
   * hit create button
 
-![](scs.senecac.on.ca/~catherine.leung/img/newrepo.png)
+![](https://scs.senecac.on.ca/~catherine.leung/img/newrepo.png)
 
 ## What you get with each repo
 
