@@ -57,6 +57,10 @@ This file is now known to git.  git is storing a version of this file
 
 ## Modify the file
 * click link for the file you created in the last step 
+
+![](https://scs.senecac.on.ca/~catherine.leung/img/reopen.png)
+
+
 * hit the pencil icon in top right to edit the file
 * insert the following line after "HIJK"
 ```
