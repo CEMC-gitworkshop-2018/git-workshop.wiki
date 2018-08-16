@@ -66,9 +66,15 @@ This file is now known to git.  git is storing a version of this file
 ```
 LMNOP
 ```
-* then click commit changes button
+
 
 ![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
+
+
+* then click commit changes button
+
+![](https://scs.senecac.on.ca/~catherine.leung/img/commit2.png)
+
 
 ## Lets look at the history
 * click on the file in code tab
