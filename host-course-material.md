@@ -42,13 +42,7 @@ Not only can github be used to provide a place for your students to submit assig
 * [assignment 2](assignment-2)
 * [assignment 3](assignment-3)
 
-### Some wiki organizational tips:
 
-* Create a private repository and write up things you may wish to keep around (possibly alter) from semester to semester... this could include things like assignment writeups, testers, lab write ups.  When you need it, simply pull up the appropriate file/wiki page from private repo and copy into the one for your current course repo
-* For your course wiki home page, create a set of links to all your docs for term (you can always adjust).  Some documents will have a single semester life, while others may be around for years.
-  * for multi-semester documents that you don't plan to change from term to term (for example, maybe you have a guide for documentation), create a separate repository either under your individual account or organization which can be read by anyone with the appropriate access.
-  * provide a link to that instead of to a local page
-* When a new term occurs, simply copy and paste your home page, any multi-semester docs will still be there, new docs can be created by simply clicking on link and filling in the page.
 
 
 ## resources
@@ -57,11 +51,17 @@ Not only can github be used to provide a place for your students to submit assig
 * [animation](https://example.com)
 
 ```
+### Some wiki organizational tips:
 
+* Create a private repository and write up things you may wish to keep around (possibly alter) from semester to semester... this could include things like assignment writeups, testers, lab write ups.  When you need it, simply pull up the appropriate file/wiki page from private repo and copy into the one for your current course repo
+* For your course wiki home page, create a set of links to all your docs for term (you can always adjust).  Some documents will have a single semester life, while others may be around for years.
+  * for multi-semester documents that you don't plan to change from term to term (for example, maybe you have a guide for documentation), create a separate repository either under your individual account or organization which can be read by anyone with the appropriate access.
+  * provide a link to that instead of to a local page
+* When a new term occurs, simply copy and paste your home page, any multi-semester docs will still be there, new docs can be created by simply clicking on link and filling in the page.
 
 ## Issue
 
-Use it like a forum... everyone who can read can discuss.  
+Use it like a forum... everyone who can read has access
 
 ## Github pages
 
