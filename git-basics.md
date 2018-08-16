@@ -43,6 +43,10 @@ ABCDEFG
 HIJK
 QRS
 ```
+![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
+
+
+
 * hit the commit new file button (keep the default Commit directly to the master branch setting in the radio buttons)
 
 ![](https://scs.senecac.on.ca/~catherine.leung/img/commitnew.png)
@@ -60,7 +64,7 @@ LMNOP
 ```
 * then click commit changes button
 
-![](https://scs.senecac.on.ca/~catherine.leung/img/editfile1.png)
+![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
 
 ## Lets look at the history
 * click on the file in code tab
