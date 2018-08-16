@@ -17,6 +17,7 @@ In this first activity we will learn some basic git terminology by creating repo
 * this repo can be public
   * check the the "Initialize with a README" checkbox
   * hit create button
+
 ![](https://scs.senecac.on.ca/~catherine.leung/img/createrepo.png)
 
 
