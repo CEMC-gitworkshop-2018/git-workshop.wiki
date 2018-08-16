@@ -15,6 +15,8 @@ In this first activity we will learn some basic git terminology by creating repo
   * check the the "Initialize with a README" checkbox
   * hit create button
 
+![](scs.senecac.on.ca/~catherine.leung/img/newrepo.png)
+
 ## What you get with each repo
 
 Once you have a repo in github, there are a number of things that come with the repo.  Notice the row of tabs at the top of the screen.  The first tab name code is essentially every file your repo tracks.  Currently there is a single README.md file.  The other tabs are:
