@@ -10,3 +10,5 @@
 * [Understanding Git using Github](git-basics)
 * [Group Work In Github](group-work)
 
+### Optional Session 2 
+* [Understanding Git on the command line](git-cmd)
