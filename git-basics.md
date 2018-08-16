@@ -58,17 +58,21 @@ This file is now known to git.  git is storing a version of this file
 ## Modify the file
 * click link for the file you created in the last step 
 
-![](https://scs.senecac.on.ca/~catherine.leung/img/reopen.png)
 
 
 * hit the pencil icon in top right to edit the file
+
+![](https://scs.senecac.on.ca/~catherine.leung/img/reopen.png)
+
 * insert the following line after "HIJK"
+
 ```
 LMNOP
 ```
-
-
 ![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
+
+
+
 
 
 * then click commit changes button
