@@ -43,7 +43,7 @@ ABCDEFG
 HIJK
 QRS
 ```
-![](https://scs.senecac.on.ca/~catherine.leung/img/editfile2.png)
+![](https://scs.senecac.on.ca/~catherine.leung/img/editfile1.png)
 
 
 
