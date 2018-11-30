@@ -26,6 +26,8 @@ NOTE: I will only look at work in the repos created through the method described
 
 The above produces this:
 
+****
+
 This is not worth any marks but must be completed in order for you to submit your assignments
 
 ### Create a private repository (repo for short) for the course.
